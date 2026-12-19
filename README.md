@@ -28,7 +28,7 @@ Kaggle, "Fitness Tracker Dataset" (nadeemajeedch): https://www.kaggle.com/datase
 ## Principais resultados e limitações
 - H1: não sustentada (ρ = 0,031; *p* = 0,19).
 - H2: diferença geral pequena; por faixa, só 20-29 anos passa no limiar de Bonferroni (p = 0,003 < 0,010).
-- H3: associação negativa fraca (ρ = -0,12).
+- H3: associação negativa fraca (ρ = -0,12; p = 4,06 × 10⁻⁷, n = 1.758); por faixas, Kruskal–Wallis H = 38,17, p = 1,03 × 10⁻⁷.
 - As variáveis são quase independentes entre si, o que limita conclusões sobre o mundo real. Os resultados são associações, não causas.
 - 441 registros (24,5%) têm ao menos um valor ausente; a decisão D3 compara três estratégias de tratamento.
 
