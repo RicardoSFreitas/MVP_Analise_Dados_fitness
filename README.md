@@ -3,7 +3,7 @@
 MVP de Análise de Dados e Boas Práticas - pós-graduação. Autor Ricardo Soares de Freitas. Versão entregue 19/12/2026 (release v1.0).
 
 ## Problema e perguntas
-Análise descritiva de 1.800 registros de treino de um dataset de acompanhamento de atividade física, o foco é o gasto calórico `Calories_Burned`. A análise também avalia a qualidade dos dados e documenta as decisões de limpeza e preparação. 
+Análise descritiva de 1.800 registros de um dataset de acompanhamento de atividade física, o foco é o gasto calórico `Calories_Burned`. A análise também avalia a qualidade dos dados e documenta as decisões de limpeza e preparação. 
 - H1: a duração da sessão está associada ao gasto calórico?
 - H2a: Considerando toda a amostra, o gasto calórico difere entre os tipos de treino?
 - H2b: Dentro de cada faixa etária, o gasto calórico difere entre os tipos de treino?
