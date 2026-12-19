@@ -4,10 +4,10 @@ MVP de Análise de Dados e Boas Práticas - pós-graduação. Autor Ricardo Soar
 
 ## Problema e perguntas
 Análise descritiva de 1.800 registros de um dataset de acompanhamento de atividade física, o foco é o gasto calórico `Calories_Burned`. A análise também avalia a qualidade dos dados e documenta as decisões de limpeza e preparação. 
-- H1: a duração da sessão está associada ao gasto calórico?
+- H1: A duração da sessão está associada ao gasto calórico?
 - H2a: Considerando toda a amostra, o gasto calórico difere entre os tipos de treino?
 - H2b: Dentro de cada faixa etária, o gasto calórico difere entre os tipos de treino?
-- H3: a frequência cardíaca de repouso está associada ao gasto calórico?
+- H3: A frequência cardíaca de repouso está associada ao gasto calórico?
 
 O notebook termina na preparação dos dados. Não há treino de modelos.
 
@@ -28,7 +28,7 @@ Kaggle, "Fitness Tracker Dataset" (nadeemajeedch): https://www.kaggle.com/datase
 
 ## Principais resultados e limitações
 - H1: Não sustentada; Spearman (ρ = 0,031; p = 0,19, n = 1.754).
-- H2a: Diferença geral pequena; Kruskal-Wallis H = 9,06; p = 0,028; n = 1.717. Medianas: Yoga 1.070 kcal, Cardio 1.057 kcal, HIIT = 1.005 kcal e Strength 993 kcal.
+- H2a: Diferença geral pequena; Kruskal-Wallis (H = 9,06; p = 0,028; n = 1.717). Medianas: Yoga 1.070 kcal, Cardio 1.057 kcal, HIIT = 1.005 kcal e Strength 993 kcal.
 - H2b: Parcialmente sustentada; Com limiar de Bonferroni de 0,010, só a faixa de 20-29 anos difere (p = 0,003; n = 463). Nas demais, p entre 0,289 e 0,707.
 - H3: Associação negativa fraca; Spearman (ρ = -0,12; p = 4,06 × 10⁻⁷, n = 1.758). Mediana de 959,0 kcal em 70-74 bpm contra 1.113,5 kcal em 50-54 bpm.
 
