@@ -12,6 +12,7 @@ o notebook termina na preparação dos dados. Não há treino de modelos.
 
 ## Arquivos
 | Arquivo | Conteúdo |
+|---|---|
 | `MVP_Analise_Dados_fitness.ipynb` | Notebook com o código, os resultados e as interpretações |
 | `gym_members_exercise_tracking_synthetic_data.csv` | Dados (1.800 linhas, 15 colunas) |
 | `README.md`| Este arquivo |
